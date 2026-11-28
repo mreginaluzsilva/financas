@@ -1,0 +1,11 @@
+.git
+data
+frontend/node_modules
+frontend/dist
+**/__pycache__
+**/.pytest_cache
+backend/tests
+*.db
+*.xlsx
+*.ofx
+*.csv

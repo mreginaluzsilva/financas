@@ -1,0 +1,13 @@
+services:
+  financas:
+    build: .
+    container_name: financas
+    # roda com o seu usuário, para os arquivos em ./data serem seus (e não do root)
+    user: "${UID:-1000}:${GID:-1000}"
+    ports:
+      # 127.0.0.1 = só o seu computador acessa (ninguém da rede Wi-Fi)
+      - "127.0.0.1:8000:8000"
+    volumes:
+      # o banco de dados fica nesta pasta, fora do container
+      - ./data:/app/data
+    restart: unless-stopped

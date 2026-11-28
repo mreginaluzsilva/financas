@@ -1,0 +1,18 @@
+# seus dados financeiros NUNCA vão pro GitHub
+data/*
+!data/.gitkeep
+*.db
+*.db-wal
+*.db-shm
+*.xlsx
+*.ofx
+*.csv
+
+# build / dependências
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
